@@ -1,6 +1,6 @@
 /* eslint-disable react/prop-types */
 import { useState } from 'react';
-import '../styles/RecipesInput.css';
+import '../styles/RecipesForm.css';
 
 const RecipesInputSection = ({ recipes, setRecipes }) => {
     // Données de la recette en cours d'écriture
