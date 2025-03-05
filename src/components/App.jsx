@@ -29,11 +29,7 @@ function App() {
   };
 
   // Supprimer une recette
-  const deleteRecipe = (index) => {
-    const updatedRecipes = [...recipes];
-    updatedRecipes.splice(index, 1);
-    setRecipes(updatedRecipes);
-  };
+  const deleteRecipe = index => setRecipes(recipes.filter(i => i == index));
 
   // Afficher le formulaire
   const hideRecipes = () => {
