@@ -1,9 +1,9 @@
 /* eslint-disable react/prop-types */
-import {} from 'react'
+import '../styles/Section.css';
 
-const Section = ({ className, title, children }) => {
+const Section = ({ id, title, children }) => {
   return (
-    <section className={className}>
+    <section id={id}>
         <h1 className='title'>{title}</h1>
         {children}
     </section>

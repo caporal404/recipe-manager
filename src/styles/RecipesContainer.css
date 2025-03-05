@@ -1,16 +1,10 @@
 #recipes-container {
-    position: absolute;
     z-index: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
     overflow-y: hidden;
-}
-
-#recipes-container a {
-    left: 5%;
-    span { margin-right: 3px; }
+    a {
+        left: 5%;
+        span { margin-right: 3px; }
+    }
 }
 
 .recipes {
