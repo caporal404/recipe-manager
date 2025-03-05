@@ -1,7 +1,7 @@
 import '../styles/Recipe.css';
 
 /* eslint-disable react/prop-types */
-const Recipe = ({ data, onDelete }) => {
+const Recipe = ({ data = {}, onDelete = f => f }) => {
   return (
     <div className="Recipe">
       <button onClick={onDelete}>❌</button>
