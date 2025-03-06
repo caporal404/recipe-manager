@@ -1,8 +1,8 @@
 /* eslint-disable react/prop-types */
 import { useState } from 'react';
-import '../styles/RecipesForm.css';
+import '../styles/AddRecipeForm.css';
 
-const RecipesForm = ({ onNewRecipe = f => f }) => {
+const AddRecipeForm = ({ onNewRecipe = f => f }) => {
     // Données de la recette en cours d'écriture
     const [title, setTitle] = useState("");
     const [description, setDescription] = useState("");
@@ -65,4 +65,4 @@ const RecipesForm = ({ onNewRecipe = f => f }) => {
     )
 }
 
-export default RecipesForm;
+export default AddRecipeForm;

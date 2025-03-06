@@ -1,7 +1,7 @@
 import { useState } from "react";
 import '../styles/App.css';
 import Section from './Section';
-import RecipesForm from "./RecipesForm";
+import AddRecipeForm from "./AddRecipeForm";
 import RecipeList from "./RecipeList";
 
 
@@ -46,7 +46,7 @@ function App() {
   return (
     <div className="App">
       <Section id='recipes-form' title='Gestionnaire de Recettes'>
-        <RecipesForm onNewRecipe={addRecipe} />
+        <AddRecipeForm onNewRecipe={addRecipe} />
         <a onClick={showRecipes}>Recettes<span>&gt;</span></a>
       </Section>
       <Section id='recipes-container' title={ recipes.length ? 'Mes recettes' : '' }>
