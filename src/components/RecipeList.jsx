@@ -1,11 +1,11 @@
 /* eslint-disable react/prop-types */
 import Recipe from './Recipe';
-import '../styles/RecipesContainer.css';
+import '../styles/RecipeList.css';
 
-const RecipesContainer = ({ data = [], onDeleteRecipe = f => f }) => {
+const RecipeList = ({ data = [], onDeleteRecipe = f => f }) => {
     if (!data.length) return <div className='no-recipe'>Aucune recette disponible</div> 
     return (
-        <div className="recipes">
+        <div className="recipe-list">
             {
                 data.map((recipe, index) => (
                     <Recipe key={index} data={recipe} onDelete={index => onDeleteRecipe(index)} />
@@ -15,4 +15,4 @@ const RecipesContainer = ({ data = [], onDeleteRecipe = f => f }) => {
     )
 }
 
-export default RecipesContainer;
+export default RecipeList;

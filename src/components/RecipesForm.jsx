@@ -9,7 +9,7 @@ const RecipesForm = ({ onNewRecipe = f => f }) => {
     const [ingredients, setIngredients] = useState([]);
     const [steps, setSteps] = useState([]);
 
-    // Fonction d'ajout d'une recette
+    // Ajout d'une recette
     const submit = e => {
         e.preventDefault();
         onNewRecipe(title, description, ingredients, steps);
