@@ -49,7 +49,7 @@ function App() {
         <RecipesForm onNewRecipe={addRecipe} />
         <a onClick={e => { e.preventDefault(); showRecipes() }}>Recettes<span>&gt;</span></a>
       </Section>
-      <Section id='recipes-container' title='Mes recettes'>
+      <Section id='recipes-container' title={ recipes.length ? 'Mes recettes' : '' }>
         <RecipesContainer data={recipes} onDeleteRecipe={deleteRecipe} />
         <a onClick={(e) => { e.preventDefault(); hideRecipes(); }}><span>&lt;</span>Acceuil</a>
       </Section>

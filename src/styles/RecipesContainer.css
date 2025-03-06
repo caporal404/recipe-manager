@@ -22,3 +22,9 @@
     content: "";
     width: 300px;
 }
+
+.no-recipe {
+    font-size: 1.7em;
+    color: #555;
+    font-weight: bold;
+}
