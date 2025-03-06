@@ -43,4 +43,11 @@ form button {
     font-size: 1.2rem;
     cursor: pointer;
     margin-top: 20px;
+    color: #ddd;
+    background-color: #07bb19;
+    transition: background-color 250ms;
+}
+
+form button:hover {
+    background-color: #078f15;
 }
