@@ -8,6 +8,16 @@ const RecipesForm = ({ onNewRecipe = f => f }) => {
     const [description, setDescription] = useState("");
     const [ingredients, setIngredients] = useState([]);
     const [steps, setSteps] = useState([]);
+
+    // Fonction d'ajout d'une recette
+    const submit = e => {
+        e.preventDefault();
+        onNewRecipe(title, description, ingredients, steps);
+        setTitle(""); 
+        setDescription("");
+        setSteps([]);
+        setIngredients([]);
+    }
     
     return (
         <form>
@@ -50,15 +60,7 @@ const RecipesForm = ({ onNewRecipe = f => f }) => {
                 />
             </label>
             
-            <button onClick={e => {
-                e.preventDefault();
-                onNewRecipe(title, description, ingredients, steps);
-                // Réinitialiser le champ description
-                setTitle(""); 
-                setDescription("");
-                setSteps([]);
-                setIngredients([]);
-            }}>Ajouter</button>
+            <button onClick={submit}>Ajouter</button>
         </form>
     )
 }
